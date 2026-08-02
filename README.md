@@ -2,7 +2,7 @@ What's up, human?
 
 Welcome to my little corner of GitHub.
 
-I'm *Anele Bango*, a Web Developer from Cape Town 🇿🇦 who enjoys turning coffee ☕ into websites and ideas into code.
+I'm *Anele Bango*, a Web Developer from Cape Town 🇿🇦 who enjoys turning coffee into websites and ideas into code.
 
 I build websites, web applications, and occasionally spend hours debugging... only to realise I forgot a semicolon. 
 
