@@ -8,4 +8,4 @@ I build websites, web applications, and occasionally spend hours debugging... on
 
 Feel free to look around. Feedback is always welcome.
 
-Check out this coll repo for now: github.com/anele-bango/MaliYam
+Check out this coll repo for now: [github.com/anele-bango/MaliYam](https://github.com/anele-bango/Mali-Yam)
